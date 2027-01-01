@@ -280,8 +280,8 @@
 </head>
 <body>
 
-  <!-- Audio -->
-  <audio id="bg-music" src="alexandra.mp3" loop preload="auto"></audio>
+  <!-- Audio (Sudah disesuaikan ke sweetmomen.mp3) -->
+  <audio id="bg-music" src="sweetmomen.mp3" loop preload="auto"></audio>
 
   <!-- Layar Pembuka (Sekali ketuk -> langsung masuk + lagu jalan) -->
   <div id="intro-overlay" onclick="startExperience()">
@@ -300,7 +300,7 @@
   <!-- Kontrol Musik -->
   <button class="music-btn" id="music-btn" onclick="toggleMusic()">
     <span class="dot-live"></span>
-    <span id="music-label">Reality Club · Alexandra</span>
+    <span id="music-label">Sweet Moment</span>
   </button>
 
   <!-- Konten Slide -->
@@ -358,10 +358,10 @@
     function updateMusicUI(isPlaying) {
       if (isPlaying) {
         musicBtn.classList.add('playing');
-        musicLabel.textContent = 'Putar · Alexandra';
+        musicLabel.textContent = 'Putar · Sweet Moment';
       } else {
         musicBtn.classList.remove('playing');
-        musicLabel.textContent = 'Jeda · Alexandra';
+        musicLabel.textContent = 'Jeda · Sweet Moment';
       }
     }
 
